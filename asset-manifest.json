@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/youtube/static/css/main.7268ba99.css",
+    "main.js": "/youtube/static/js/main.821b1e97.js",
+    "index.html": "/youtube/index.html",
+    "main.7268ba99.css.map": "/youtube/static/css/main.7268ba99.css.map",
+    "main.821b1e97.js.map": "/youtube/static/js/main.821b1e97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7268ba99.css",
+    "static/js/main.821b1e97.js"
+  ]
+}
